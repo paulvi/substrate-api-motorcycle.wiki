@@ -3,9 +3,9 @@ Welcome to the substrate-api-sidecar-java wiki!
 ## Name me
 
 substrate-api-sidecar SAS  
-substrate-api-motocycle SAM  
-substrate-api-motocycle-openapi-client-java  
-substrate-api-motocycle-openapi-client-go  
+substrate-api-motorcycle SAM  
+substrate-api-motorcycle-openapi-client-java  
+substrate-api-motorcycle-openapi-client-go  
 
 ## Links
 
